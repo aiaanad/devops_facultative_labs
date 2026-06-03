@@ -1,0 +1,13 @@
+# Секреты Terraform
+*.tfvars
+.terraform/
+
+# Секреты Ansible
+.vault_pass
+*.retry
+
+# Временные файлы
+.yc-token
+
+# пока не готов отчет
+*.md

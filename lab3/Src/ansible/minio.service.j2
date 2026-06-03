@@ -1,0 +1,14 @@
+[Unit]
+Description=MinIO
+After=network.target
+
+[Service]
+User=ubuntu
+Environment="MINIO_ROOT_USER={{ minio_root_user }}"
+Environment="MINIO_ROOT_PASSWORD={{ minio_root_password }}"
+ExecStart=/usr/local/bin/minio server /mnt/data --console-address ":9001"
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
